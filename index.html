@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d1117">
+  <meta name="description" content="Alejandro G. Vera — autor técnico, instructor, desarrollador y entusiasta de la ciberseguridad.">
+  <title>Alejandro G. Vera — Author · Developer · Ethical Hacker</title>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0d1117;--panel:#161b22;--panel2:#1c2430;--line:#30363d;--text:#e6edf3;--muted:#8b949e;--blue:#58a6ff;--green:#3fb950;--purple:#bc8cff;--cyan:#79c0ff;--shadow:0 24px 70px #0005}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}body{margin:0;background:radial-gradient(ellipse at 75% 10%,#13202d 0,transparent 35%),var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;line-height:1.7}
+    a{color:inherit;text-decoration:none}a:hover{color:var(--blue)}.container{width:min(1120px,calc(100% - 42px));margin:auto}
+    header{position:sticky;top:0;z-index:20;background:#0d1117eF;backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font:600 18px 'JetBrains Mono',monospace;letter-spacing:-.6px}.brand .braces{color:var(--blue)}.navlinks{display:flex;align-items:center;gap:26px;color:var(--muted);font-size:13px}.navlinks a{transition:.2s}.navlinks a:hover{color:var(--text)}.navlinks .contact{background:#1f6feb;color:white;padding:9px 15px;border:1px solid #388bfd;border-radius:7px}
+    .hero{min-height:610px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:56px;padding:70px 0 86px}.eyebrow{font:500 13px 'JetBrains Mono',monospace;color:var(--blue);letter-spacing:.04em}.hero h1{font-size:clamp(42px,6vw,68px);line-height:1.06;letter-spacing:-.055em;margin:15px 0 12px}.hero h1 span{color:#fff}.role{font-size:20px;color:var(--green);font-weight:600;margin-bottom:22px}.intro{max-width:570px;color:var(--muted);font-size:15px}.intro strong{color:#c9d1d9;font-weight:600}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;gap:9px;padding:11px 17px;border-radius:8px;border:1px solid var(--line);font-size:13px;font-weight:600;transition:transform .2s,border .2s}.btn:hover{transform:translateY(-2px);border-color:var(--blue)}.btn.primary{background:#1f6feb;border-color:#388bfd;color:white}.metrics{display:flex;gap:34px;margin-top:38px;flex-wrap:wrap}.metric strong{display:block;color:var(--blue);font:700 25px 'JetBrains Mono',monospace}.metric span{font-size:12px;color:var(--muted)}
+    .terminal{background:linear-gradient(145deg,#1c2735,#131a23);border:1px solid #303d4b;border-radius:14px;overflow:hidden;box-shadow:var(--shadow);transform:perspective(1000px) rotateY(-3deg)}.terminal-top{height:44px;background:#252f3b;border-bottom:1px solid #303d4b;display:flex;align-items:center;gap:7px;padding:0 15px}.dot{width:10px;height:10px;border-radius:50%;background:#ff5f57}.dot:nth-child(2){background:#febc2e}.dot:nth-child(3){background:#28c840}.file{margin-left:10px;color:#8b949e;font:11px 'JetBrains Mono',monospace}.terminal pre{margin:0;padding:25px 26px 29px;white-space:pre-wrap;overflow-wrap:anywhere;font:12px/1.9 'JetBrains Mono',monospace;color:#c9d1d9}.kw{color:#ff7b72}.fn{color:#d2a8ff}.str{color:#a5d6ff}.cm{color:#8b949e}
+    section{padding:82px 0;border-top:1px solid #20262e}.section-head{margin-bottom:34px}.section-head h2{font-size:clamp(28px,4vw,38px);line-height:1.2;letter-spacing:-.04em;margin:0 0 12px}.underline{height:3px;width:44px;background:var(--blue);border-radius:4px}.section-head p{color:var(--muted);margin:14px 0 0;font-size:14px}
+    .about-grid{display:grid;grid-template-columns:250px 1fr;gap:48px;align-items:start}.profile-card{background:linear-gradient(180deg,#1c2734,#161b22);border:1px solid var(--line);border-radius:14px;padding:24px;text-align:center}.avatar-wrap{width:160px;height:160px;margin:0 auto 18px;border-radius:50%;padding:4px;background:linear-gradient(135deg,var(--blue),var(--purple),var(--green))}.avatar{width:100%;height:100%;object-fit:cover;border-radius:50%;border:4px solid #161b22}.profile-card h3{margin:0;font-size:17px}.profile-card .sub{color:var(--muted);font-size:12px;margin:5px 0 16px}.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:7px}.chip{font:11px 'JetBrains Mono',monospace;padding:5px 9px;border-radius:6px;background:#212b36;border:1px solid #303d4b;color:#aab7c4}.about-copy p{color:#aeb8c4;font-size:14px;margin:0 0 16px}.about-copy p strong{color:#e6edf3}.socials{display:flex;gap:17px;flex-wrap:wrap;margin-top:22px;color:#c9d1d9;font-size:13px}.socials a{display:inline-flex;gap:7px;align-items:center}
+    .skill-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.skill-card,.project-card,.experience-card,.education-card{background:linear-gradient(145deg,#1a222c,#161b22);border:1px solid var(--line);border-radius:12px;padding:22px;transition:transform .2s,border .2s}.skill-card:hover,.project-card:hover,.experience-card:hover,.education-card:hover{transform:translateY(-3px);border-color:#465a70}.skill-icon{font-size:24px;margin-bottom:13px}.skill-card h3,.project-card h3{font-size:15px;margin:0 0 13px}.skill-card .chips{justify-content:flex-start}.skill-card .chip{background:#202832}
+    .project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.project-card{display:flex;flex-direction:column;min-height:190px}.project-card .project-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}.project-card .project-top span{font-size:23px}.project-card p{color:var(--muted);font-size:13px;margin:0 0 17px}.project-card .chips{justify-content:flex-start;margin-top:auto}.project-card a{color:var(--blue);font-size:13px;font-weight:600}
+    .timeline{display:grid;grid-template-columns:1fr 1fr;gap:16px}.experience-card h3,.education-card h3{font-size:16px;margin:0}.company{color:var(--blue);font-weight:600;font-size:13px;margin:5px 0}.date{font:11px 'JetBrains Mono',monospace;color:var(--muted);margin-bottom:12px}.experience-card p,.education-card p{font-size:13px;color:#aeb8c4;margin:0}.education-list{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.education-card{padding:18px}.education-card h3{font-size:14px}.education-card p{margin-top:6px}
+    .cert-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.cert{display:flex;gap:12px;align-items:flex-start;padding:16px;border:1px solid var(--line);border-radius:10px;background:#151c24}.cert .icon{color:var(--green);font-size:18px}.cert span{font-size:12px;color:#c9d1d9}
+    .contact-box{display:flex;justify-content:space-between;align-items:center;gap:30px;background:linear-gradient(130deg,#172536,#161b22);border:1px solid #304256;border-radius:16px;padding:34px}.contact-box h2{font-size:28px;margin:0 0 8px;letter-spacing:-.04em}.contact-box p{margin:0;color:var(--muted);font-size:14px}.contact-box .btn{white-space:nowrap}
+    footer{border-top:1px solid var(--line);padding:28px 0 35px;color:var(--muted);font-size:11px}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.disclaimer{margin-top:12px;max-width:850px}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}.reveal.visible{opacity:1;transform:none}
+    @media(max-width:900px){.hero{grid-template-columns:1fr;gap:35px;padding-top:65px}.terminal{max-width:650px}.about-grid{grid-template-columns:1fr;gap:25px}.profile-card{max-width:350px}.skill-grid{grid-template-columns:repeat(2,1fr)}.cert-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:620px){.container{width:min(100% - 28px,1120px)}nav{height:62px}.navlinks{gap:12px}.navlinks a:not(.contact){display:none}.navlinks .contact{padding:8px 12px}.hero{min-height:auto;padding:55px 0 65px}.hero h1{font-size:46px}.metrics{gap:22px}.metric strong{font-size:22px}section{padding:60px 0}.skill-grid,.project-grid,.timeline,.education-list,.cert-grid{grid-template-columns:1fr}.contact-box{align-items:flex-start;flex-direction:column;padding:25px}.contact-box h2{font-size:25px}.terminal pre{font-size:11px;padding:19px}.profile-card{margin:auto}.footer-row{flex-direction:column;gap:8px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{transition:none!important}}
+  </style>
+</head>
+<body>
+<header>
+  <nav class="container">
+    <a class="brand" href="#inicio"><span class="braces">{</span> alexx.dev <span class="braces">}</span></a>
+    <div class="navlinks">
+      <a href="#sobre-mi">Sobre mí</a><a href="#skills">Skills</a><a href="#open-source">Open Source</a><a href="#experiencia">Experiencia</a><a class="contact" href="#contacto">Contacto</a>
+    </div>
+  </nav>
+</header>
+<main>
+  <section class="hero container" id="inicio" style="border-top:0">
+    <div>
+      <div class="eyebrow">Hola, soy Alejandro G. Vera</div>
+      <h1><span>Autor.</span><br>Developer.<br><span>Ethical Hacker.</span></h1>
+      <div class="role">IT · Ciberseguridad · Educación</div>
+      <p class="intro">Creo contenido técnico, enseño tecnología y exploro la seguridad informática. Mi trabajo conecta <strong>conocimiento, práctica y creatividad</strong> para convertir conceptos complejos en herramientas de aprendizaje claras y útiles.</p>
+      <div class="actions">
+        <a class="btn primary" href="#open-source">Explorar proyectos <span>↗</span></a>
+        <a class="btn" href="mailto:eldiosvolador@hotmail.com">Hablemos <span>↗</span></a>
+        <a class="btn" href="CV-Alejandro-G-Vera.pdf" target="_blank" rel="noopener">Ver CV <span>↗</span></a>
+      </div>
+      <div class="metrics">
+        <div class="metric"><strong>58.5K+</strong><span>Estudiantes en Udemy</span></div>
+        <div class="metric"><strong>13</strong><span>Cursos como instructor</span></div>
+        <div class="metric"><strong>10+ años</strong><span>Experiencia freelance</span></div>
+      </div>
+    </div>
+    <div class="terminal" aria-label="Ventana de código decorativa">
+      <div class="terminal-top"><i class="dot"></i><i class="dot"></i><i class="dot"></i><span class="file">profile.py</span></div>
+      <pre><span class="kw">class</span> <span class="fn">AlejandroGVera</span>:
+    <span class="kw">def</span> <span class="fn">__init__</span>(self):
+        self.focus = [
+            <span class="str">"ethical hacking"</span>,
+            <span class="str">"cybersecurity"</span>,
+            <span class="str">"software development"</span>,
+            <span class="str">"technical writing"</span>
+        ]
+        self.mission = <span class="str">"share knowledge"</span>
+
+    <span class="kw">def</span> <span class="fn">create</span>(self):
+        <span class="kw">return</span> <span class="str">"learn · build · teach"</span>
+
+<span class="cm"># Technology with purpose.</span></pre>
+    </div>
+  </section>
+
+  <section id="sobre-mi">
+    <div class="container reveal">
+      <div class="section-head"><h2>Sobre mí</h2><div class="underline"></div><p>Un perfil que combina tecnología, enseñanza y expresión artística.</p></div>
+      <div class="about-grid">
+        <aside class="profile-card">
+          <div class="avatar-wrap"><img class="avatar" src="rabbit.jpg" alt="Avatar rabbit de Alejandro"></div>
+          <h3>Alejandro G. Vera</h3><div class="sub">Autor técnico · Instructor · Developer</div>
+          <div class="chips"><span class="chip">Ethical Hacking</span><span class="chip">Linux</span><span class="chip">Writer</span><span class="chip">Jazz & Blues</span></div>
+        </aside>
+        <div class="about-copy">
+          <p>Soy autor, docente y profesional especializado en tecnologías de la información, ciberseguridad y hacking ético. A lo largo de mi trayectoria desarrollé libros y materiales formativos sobre <strong>pentesting, seguridad ofensiva, análisis de vulnerabilidades, Linux, programación, Metasploit, Nmap, Python e informática forense.</strong></p>
+          <p>Mis publicaciones buscan transformar conceptos técnicos complejos en contenidos claros, prácticos y aplicables. Como instructor en Udemy, mis cursos han llegado a <strong>más de 58.500 estudiantes</strong>. Mi enfoque combina fundamentos sólidos, aprendizaje progresivo, laboratorios controlados y una perspectiva ética orientada a la prevención, la auditoría y la mejora continua de la seguridad.</p>
+          <p>Mi actividad también se extiende al arte: soy escritor, poeta, ensayista, guitarrista y cantante. En la tecnología y en la música encuentro una misma actitud: curiosidad, disciplina, creatividad y la capacidad de observar aquello que permanece oculto.</p>
+          <div class="socials">
+            <a href="https://github.com/AlexielArdilla" target="_blank" rel="noopener">⌘ GitHub</a>
+            <a href="https://www.linkedin.com/in/pro-techie" target="_blank" rel="noopener">▣ LinkedIn</a>
+            <a href="https://alexxcyberlibrary.blogspot.com/" target="_blank" rel="noopener">▤ Blog técnico</a>
+            <a href="CV-Alejandro-G-Vera.pdf" target="_blank" rel="noopener">▧ Currículum</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="container reveal">
+      <div class="section-head"><h2>Skills & áreas de conocimiento</h2><div class="underline"></div><p>Herramientas y disciplinas presentes en mi recorrido profesional y formativo.</p></div>
+      <div class="skill-grid">
+        <article class="skill-card"><div class="skill-icon">⌘</div><h3>Seguridad informática</h3><div class="chips"><span class="chip">Ethical Hacking</span><span class="chip">Pentesting</span><span class="chip">Kali Linux</span><span class="chip">Nmap</span><span class="chip">Metasploit</span><span class="chip">Forensics</span></div></article>
+        <article class="skill-card"><div class="skill-icon">⌨</div><h3>Desarrollo</h3><div class="chips"><span class="chip">Python</span><span class="chip">FullStack</span><span class="chip">Web Development</span><span class="chip">Programming</span><span class="chip">Linux</span></div></article>
+        <article class="skill-card"><div class="skill-icon">▤</div><h3>Escritura técnica</h3><div class="chips"><span class="chip">Technical Writing</span><span class="chip">IT Books</span><span class="chip">Educational Content</span><span class="chip">Amazon KDP</span></div></article>
+        <article class="skill-card"><div class="skill-icon">◉</div><h3>Educación</h3><div class="chips"><span class="chip">Udemy Instructor</span><span class="chip">Course Design</span><span class="chip">English B2</span><span class="chip">Workshops</span></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="open-source">
+    <div class="container reveal">
+      <div class="section-head"><h2>Open Source & publicaciones</h2><div class="underline"></div><p>Contenido, proyectos y recursos para compartir conocimiento con la comunidad.</p></div>
+      <div class="project-grid">
+        <article class="project-card"><div class="project-top"><span>▧</span><span class="chip">GitHub</span></div><h3>El libro secreto de Bash Scripting</h3><p>Proyecto editorial y técnico dedicado al scripting en Bash y al entorno Linux.</p><div class="chips"><span class="chip">Bash</span><span class="chip">Linux</span><span class="chip">Scripting</span></div><p style="margin-top:18px"><a href="https://github.com/AlexielArdilla/El-libro-secreto-de-bash-scripting" target="_blank" rel="noopener">Ver repositorio ↗</a></p></article>
+        <article class="project-card"><div class="project-top"><span>▤</span><span class="chip">Amazon KDP</span></div><h3>Libros técnicos de IT</h3><p>Creación, edición y publicación independiente de libros técnicos, educativos y manuales prácticos.</p><div class="chips"><span class="chip">Technical Books</span><span class="chip">Cybersecurity</span><span class="chip">Publishing</span></div><p style="margin-top:18px"><a href="https://www.amazon.com/stores/author/B00GI26T22/allbooks" target="_blank" rel="noopener">Explorar Amazon KDP ↗</a></p></article>
+        <article class="project-card"><div class="project-top"><span>◎</span><span class="chip">Udemy</span></div><h3>Formación online</h3><p>Instructor en 13 cursos, con más de 58.500 estudiantes en distintas áreas de IT y hacking ético.</p><div class="chips"><span class="chip">Cybersecurity</span><span class="chip">IT Education</span></div><p style="margin-top:18px"><a href="https://www.udemy.com/user/alejandro-gonzalo-vera/" target="_blank" rel="noopener">Visitar Udemy ↗</a></p></article>
+        <article class="project-card"><div class="project-top"><span>✎</span><span class="chip">Blog</span></div><h3>Alexx Cyber Library</h3><p>Blog técnico con publicaciones y materiales relacionados con tecnología y ciberseguridad.</p><div class="chips"><span class="chip">Research</span><span class="chip">Writing</span></div><p style="margin-top:18px"><a href="https://alexxcyberlibrary.blogspot.com/" target="_blank" rel="noopener">Leer el blog ↗</a></p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="experiencia">
+    <div class="container reveal">
+      <div class="section-head"><h2>Experiencia</h2><div class="underline"></div><p>Experiencia profesional, independiente y docente.</p></div>
+      <div class="timeline">
+        <article class="experience-card"><h3>Instructor</h3><div class="company">Udemy · Freelance Applications</div><div class="date">Febrero 2021 — Actualidad</div><p>Instructor en 13 cursos de Udemy.com, con más de 58.500 alumnos.</p></article>
+        <article class="experience-card"><h3>Autor independiente / Creador de contenido</h3><div class="company">Amazon KDP Publishing</div><div class="date">Julio 2025 — Actualidad</div><p>Creación, edición y publicación de contenido original: libros técnicos, educativos y manuales prácticos.</p></article>
+        <article class="experience-card"><h3>Programador web</h3><div class="company">Freelance</div><div class="date">Septiembre 2020 — Septiembre 2021</div><p>Desarrollo de páginas web para comercios y proyectos de conocidos.</p></article>
+        <article class="experience-card"><h3>Profesor particular de guitarra</h3><div class="company">José C. Paz, Buenos Aires</div><div class="date">Febrero 2011 — Septiembre 2020</div><p>Clases especializadas en jazz, blues, armonía tonal moderna y composición.</p></article>
+        <article class="experience-card"><h3>Profesor particular de inglés</h3><div class="company">José C. Paz, Buenos Aires</div><div class="date">Febrero 2011 — Enero 2018</div><p>Clases de apoyo de inglés para niños, adolescentes y adultos.</p></article>
+        <article class="experience-card"><h3>Coordinador de talleres literarios</h3><div class="company">Udemy · América Latina</div><div class="date">Febrero 2021 — Actualidad</div><p>Actividad vinculada a la coordinación de talleres literarios.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="educacion">
+    <div class="container reveal">
+      <div class="section-head"><h2>Educación & certificaciones</h2><div class="underline"></div><p>Formación académica y profesional consignada en mi CV.</p></div>
+      <div class="education-list">
+        <article class="education-card"><h3>UNPAZ</h3><p>Analista de Sistemas · Programación informática 2019 - Actualidad</p></article>
+        <article class="education-card"><h3>Centro de e-Learning UTN FRBA</h3><p>Experto Universitario en Hacking Ético y Ciberseguridad · marzo–septiembre 2023</p></article>
+        <article class="education-card"><h3>Centro de e-Learning UTN FRBA</h3><p>Professional FullStack Developer · febrero–septiembre 2023</p></article>
+        <article class="education-card"><h3>Codecademy</h3><p>FullStack Engineer Career Path · febrero–octubre 2021</p></article>
+        <article class="education-card"><h3>Platzi</h3><p>Lifelong learning · Information Technologies 2024 - Actualidad</p></article>
+        <article class="education-card"><h3>Idiomas</h3><p>Español: nativo/bilingüe · Inglés: nivel profesional completo · Constancia de evaluación B2</p></article>
+      </div>
+      <div style="height:24px"></div>
+      <div class="cert-grid">
+        <div class="cert"><span class="icon">✓</span><span>Ethical Hacking with Kali Linux</span></div>
+        <div class="cert"><span class="icon">✓</span><span>IA Generativa — Prompt Engineering con ChatGPT-4</span></div>
+        <div class="cert"><span class="icon">✓</span><span>Curso Completo de Hacking Ético — Aprende Todo (2023)</span></div>
+        <div class="cert"><span class="icon">✓</span><span>Alto ChatGPT</span></div>
+        <div class="cert"><span class="icon">✓</span><span>Negociación</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <div class="container reveal">
+      <div class="contact-box">
+        <div><h2>¿Creamos algo interesante?</h2><p>Para proyectos, formación, publicaciones o colaboraciones, escribime.</p></div>
+        <a class="btn primary" href="mailto:eldiosvolador@hotmail.com">Contactar por email ↗</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="container">
+    <div class="footer-row"><span>© 2026 Alejandro G. Vera · Todos los derechos reservados.</span><span>Diseñado con código, curiosidad y café ☕</span></div>
+    <p class="disclaimer">Aviso: este portfolio presenta información profesional y educativa basada en el CV proporcionado. Los enlaces externos pertenecen a sus respectivos titulares; el contenido y las métricas pueden actualizarse con el tiempo.</p>
+  </div>
+</footer>
+<script>
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, {threshold: 0.08});
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
